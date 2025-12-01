@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.2.0"
   },
   "name": "nginx-server-docker",
   "version": "1.0.0",
